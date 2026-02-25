@@ -15,11 +15,14 @@ This page will be dedicated to all my year 11 projects I will continue to add th
 ### **Requirements**
 
 The website should be easily accessible to those with bad eyesight, sensitive eyes, dyslexia, epilepsy etc.
-* Website should have a dyslexia font toggle.
+* Website should have a OpenDyslexic font toggle. 
 * All images must have alt text descriptions.
 * The background and text must have a contrast ratio of at least 4.5:1 (WCAG AA standard).
 * The font size for body text must be at least 16px.
 * Colors should be easy to differentiate but shouldn't cause eyestrain. 
 * Any GIF/Video displayed or linked should be without flashing lights or have a flash warning attached beforehand. 
+
+The website should look professional and modern. 
+* 18px header
 
 ### **Relevant implications**
