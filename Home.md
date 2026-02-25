@@ -21,6 +21,7 @@ The website should be easily accessible to those with bad eyesight, sensitive ey
 * The font size for body text must be at least 16px.
 * Colors should be easy to differentiate but shouldn't cause eyestrain. 
 * Any GIF/Video displayed or linked should be without flashing lights or have a flash warning attached beforehand. 
+* Website should be readable on Desktop and Mobile devices. 
 
 The website should look professional and modern. 
 * 18px header
