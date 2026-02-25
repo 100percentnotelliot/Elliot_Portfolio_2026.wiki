@@ -26,3 +26,6 @@ The website should look professional and modern.
 * 18px header
 
 ### **Relevant implications**
+
+### **Wireframing**
+![Website Example](<img width="529" height="575" alt="Screenshot 2026-02-26 101624" src="https://github.com/user-attachments/assets/79286a01-e183-43fa-a6b2-5148f262dd4f" />)
