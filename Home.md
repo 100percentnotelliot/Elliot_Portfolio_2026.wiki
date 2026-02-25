@@ -28,4 +28,4 @@ The website should look professional and modern.
 ### **Relevant implications**
 
 ### **Wireframing**
-!(<img width="529" height="575" alt="Screenshot 2026-02-26 101624" src="https://github.com/user-attachments/assets/79286a01-e183-43fa-a6b2-5148f262dd4f" />)
+<img width="529" height="575" alt="Screenshot 2026-02-26 101624" src="https://github.com/user-attachments/assets/79286a01-e183-43fa-a6b2-5148f262dd4f" />)
